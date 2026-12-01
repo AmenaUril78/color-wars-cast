@@ -4,12 +4,12 @@
 Use your own numbers from Langfuse. Do not make up numbers.
 Replace every ___ and every line in angle brackets < >.
 Short sentences are fine. A TA grades it (ECONOMICS, 10 points).
-Numbers below came from the Langfuse API (US region) for the two runs. Items still marked ___ or < > are for you to fill in.
+Numbers below came from the Langfuse API (US region) for the two runs.
 -->
 
 ## 1. What one viewer costs
 
-Where the numbers come from: Langfuse project `___` (US region), session (broadcast) ids `a869429a-d8b7-4514-a9f9-e56a9978b123` (run A) and `f0c497fd-3010-4102-8bfc-f36f839a95e2` (run B).
+Where the numbers come from: Langfuse project `My Project` (US region), session (broadcast) ids `a869429a-d8b7-4514-a9f9-e56a9978b123` (run A) and `f0c497fd-3010-4102-8bfc-f36f839a95e2` (run B).
 Game: `r01-s01` (red `Bot 4` vs blue `Bot 1`). Voice: `Fenrir` (run A), `Puck` (run B). Persona: `Dash`.
 
 Run A (Fenrir):
